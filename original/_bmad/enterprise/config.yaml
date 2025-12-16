@@ -1,0 +1,17 @@
+# Enterprise Module Configuration
+# Generated for enterprise delivery module
+# Version: 1.0.0
+
+# Core Configuration Values (following BMM pattern)
+user_name: Satvikjain
+communication_language: English
+document_output_language: English
+output_folder: "{project-root}/_bmad-output"
+
+# Enterprise-Specific Paths (point to custom/ folder for inputs)
+custom_folder: "{project-root}/custom"
+product_knowledge: "{custom_folder}/product-knowledge/project-context.md"
+team_config: "{custom_folder}/team-config/team-context.yaml"
+design_system: "{custom_folder}/design-system"
+agile_templates: "{custom_folder}/agile-templates"
+architecture_standards: "{custom_folder}/architecture-standards"

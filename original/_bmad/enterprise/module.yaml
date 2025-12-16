@@ -1,0 +1,19 @@
+name: enterprise
+code: ent
+description: "Enterprise Delivery Engine - Context-Aware Agile for All Teams"
+version: 1.0.0
+author: BMAD Team
+type: module
+style:
+  theme: "enterprise"
+  colors:
+    primary: "#006fcf"
+    secondary: "#4d4d4d"
+  communication_style: "Professional, Context-Aware, Compliance-Focused"
+
+# Feature Flags (generic, customizable)
+features:
+  - enterprise_context_injection
+  - strict_agile_compliance
+  - design_system_enforcement
+  - universal_team_support

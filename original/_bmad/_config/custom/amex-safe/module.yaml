@@ -1,0 +1,18 @@
+name: amex-safe
+code: amex-safe
+description: "Amex SAFe Agile Method - Custom Module"
+version: 1.0.0
+author: Amex Engineering Team
+type: method
+style:
+  theme: "professional"
+  colors:
+    primary: "#006fcf" # American Express Blue
+    secondary: "#4d4d4d"
+  communication_style: "Professional, Amex-Brand-Aligned"
+
+# Feature Flags
+features:
+  - safe_agile_terminology
+  - professional_persona
+  - strict_compliance

@@ -1,0 +1,21 @@
+name: design-to-spec
+description: "Convert Requirement to Design System-Compliant Wireframe"
+author: "Enterprise Module"
+
+# Config source
+config_source: "{project-root}/_bmad/enterprise/config.yaml"
+user_name: "{config_source}:user_name"
+communication_language: "{config_source}:communication_language"
+
+# Enterprise paths
+design_system: "{config_source}:design_system"
+output_folder: "{config_source}:output_folder"
+
+# Workflow components
+installed_path: "{project-root}/_bmad/enterprise/workflows/design-to-spec"
+instructions: "{installed_path}/instructions.md"
+
+# Output files
+default_output_file: "{output_folder}/wireframes/wireframe-{timestamp}.drawio"
+
+standalone: true

@@ -1,0 +1,27 @@
+name: safe-delivery-cycle
+description: "Full Enterprise SAFe Agile Delivery Cycle"
+author: "Enterprise Module"
+
+# Config source
+config_source: "{project-root}/_bmad/enterprise/config.yaml"
+user_name: "{config_source}:user_name"
+communication_language: "{config_source}:communication_language"
+
+# Enterprise paths
+custom_folder: "{config_source}:custom_folder"
+product_knowledge: "{config_source}:product_knowledge"
+team_config: "{config_source}:team_config"
+agile_templates: "{config_source}:agile_templates"
+output_folder: "{config_source}:output_folder"
+
+# Workflow components
+installed_path: "{project-root}/_bmad/enterprise/workflows/safe-delivery-cycle"
+instructions: "{installed_path}/instructions.md"
+
+# Output files (various stages)
+prd_output: "{output_folder}/prd.md"
+architecture_output: "{output_folder}/architecture.md"
+epics_output: "{output_folder}/epics-and-stories.md"
+rally_import: "{output_folder}/rally-import.csv"
+
+standalone: true
