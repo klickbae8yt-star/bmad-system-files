@@ -2,7 +2,7 @@
 name: create-module
 description: 'Interactive workflow to build complete BMAD modules with agents, workflows, and installation infrastructure'
 web_bundle: true
-installed_path: '{project-root}/_bmad/bmb/workflows/create-module'
+installed_path: '{project-root}/system-files/original/_bmad/bmb/workflows/create-module'
 ---
 
 # Create Module Workflow

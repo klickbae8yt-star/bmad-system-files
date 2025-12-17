@@ -20,7 +20,7 @@ Please provide:
 <step n="2" goal="Invoke Design Architect">
 <action>
 Invoke the Design Architect agent located at:
-`{project-root}/_bmad/enterprise/agents/design-architect.md`
+`{project-root}/system-files/original/_bmad/enterprise/agents/design-architect.md`
 
 Pass the user's requirements to the agent with instructions:
 - Read design system from `{design_system}/manifest.json`

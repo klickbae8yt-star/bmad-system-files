@@ -36,15 +36,15 @@ This file defines how core agents load and utilize enterprise-specific context a
 
 Core workflows can invoke these enterprise agents when needed:
 
-1. **Domain Sentinel** - `{project-root}/_bmad/enterprise/agents/domain-sentinel.md`
+1. **Domain Sentinel** - `{project-root}/system-files/original/_bmad/enterprise/agents/domain-sentinel.md`
    - **Purpose:** Product context guardian and configurator
    - **When to invoke:** During project initialization or context updates
 
-2. **Agile Bridge** - `{project-root}/_bmad/enterprise/agents/agile-bridge.md`
+2. **Agile Bridge** - `{project-root}/system-files/original/_bmad/enterprise/agents/agile-bridge.md`
    - **Purpose:** Transform BMAD stories to Rally/Jira import format
    - **When to invoke:** After creating epics & stories, before Sprint planning
 
-3. **Design Architect** - `{project-root}/_bmad/enterprise/agents/design-architect.md`
+3. **Design Architect** - `{project-root}/system-files/original/_bmad/enterprise/agents/design-architect.md`
    - **Purpose:** Generate design system-compliant wireframes
    - **When to invoke:** During UX design phase or wireframe creation
 
@@ -64,7 +64,7 @@ Core workflows can invoke these enterprise agents when needed:
 
 ### Handoff to Enterprise Agents
 When core workflows generate output (PRD, Architecture, Epics & Stories):
-- Save to `{project-root}/_bmad-output/` (standard BMAD output folder)
+- Save to `{project-root}/output/` (standard BMAD output folder)
 - Enterprise agents will read from this folder
 - Agile Bridge transforms output to Rally/Jira format
 - Design Architect creates wireframes using design system

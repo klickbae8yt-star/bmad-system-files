@@ -25,7 +25,7 @@ This uses **micro-file architecture** for disciplined execution:
 
 ### Configuration Loading
 
-Load config from `{project-root}/_bmad/bmm/config.yaml` and resolve:
+Load config from `{project-root}/system-files/original/_bmad/bmm/config.yaml` and resolve:
 
 - `project_name`, `output_folder`, `user_name`
 - `communication_language`, `document_output_language`, `user_skill_level`
@@ -33,14 +33,14 @@ Load config from `{project-root}/_bmad/bmm/config.yaml` and resolve:
 
 ### Paths
 
-- `installed_path` = `{project-root}/_bmad/bmm/workflows/2-plan-workflows/create-ux-design`
+- `installed_path` = `{project-root}/system-files/original/_bmad/bmm/workflows/2-plan-workflows/create-ux-design`
 - `template_path` = `{installed_path}/ux-design-template.md`
 - `default_output_file` = `{output_folder}/ux-design-specification.md`
 
 ### Enterprise Context (Optional)
 
-If exists, load `{project-root}/_bmad/_config/enterprise-workflow-context.md`:
-- For design system-compliant wireframes, invoke **Design Architect** (`{project-root}/_bmad/enterprise/agents/design-architect.md`)
+If exists, load `{project-root}/system-files/original/_bmad/_config/enterprise-workflow-context.md`:
+- For design system-compliant wireframes, invoke **Design Architect** (`{project-root}/system-files/original/_bmad/enterprise/agents/design-architect.md`)
 - Use design catalog from `{project-root}/custom/design-system/manifest.json`
 
 ### Output Files

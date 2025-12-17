@@ -49,16 +49,16 @@ This uses **step-file architecture** for disciplined execution:
 
 ### 1. Configuration Loading
 
-Load and read full config from {project-root}/_bmad/bmm/config.yaml and resolve:
+Load and read full config from {project-root}/system-files/original/_bmad/bmm/config.yaml and resolve:
 
 - `project_name`, `output_folder`, `user_name`, `communication_language`, `document_output_language`
 
 ### 1.5.### Enterprise Context Loading (Step 1.5)
 
-If exists, load `{project-root}/_bmad/_config/enterprise-workflow-context.md`:
-- For Rally/Jira export, invoke **Agile Bridge** (`{project-root}/_bmad/enterprise/agents/agile-bridge.md`)
+If exists, load `{project-root}/system-files/original/_bmad/_config/enterprise-workflow-context.md`:
+- For Rally/Jira export, invoke **Agile Bridge** (`{project-root}/system-files/original/_bmad/enterprise/agents/agile-bridge.md`)
 - Use templates from `{project-root}/custom/agile-templates/`
 
 ## II. PM Agent Activationep EXECUTION
 
-Load, read the full file and then execute `{project-root}/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-01-validate-prerequisites.md` to begin the workflow.
+Load, read the full file and then execute `{project-root}/system-files/original/_bmad/bmm/workflows/3-solutioning/create-epics-and-stories/steps/step-01-validate-prerequisites.md` to begin the workflow.

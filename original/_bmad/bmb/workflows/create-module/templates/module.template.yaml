@@ -50,4 +50,4 @@ prompt:
 
 # STATIC path:
 # data_path:
-#   result: "{project-root}/_bmad/{module_name}/data"
+#   result: "{project-root}/system-files/original/_bmad/{module_name}/data"

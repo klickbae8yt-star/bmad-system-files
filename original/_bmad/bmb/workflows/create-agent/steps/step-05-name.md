@@ -16,8 +16,8 @@ agentPlan: '{bmb_creations_output_folder}/agent-plan-{agent_name}.md'
 identityTemplate: '{workflow_path}/templates/agent-identity.md'
 
 # Task References
-advancedElicitationTask: '{project-root}/_bmad/core/tasks/advanced-elicitation.xml'
-partyModeWorkflow: '{project-root}/_bmad/core/workflows/party-mode/workflow.md'
+advancedElicitationTask: '{project-root}/system-files/original/_bmad/core/tasks/advanced-elicitation.xml'
+partyModeWorkflow: '{project-root}/system-files/original/_bmad/core/workflows/party-mode/workflow.md'
 ---
 
 # Step 5: Agent Naming and Identity

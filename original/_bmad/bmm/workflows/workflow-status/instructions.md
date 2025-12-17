@@ -42,7 +42,7 @@
 
   <check if="response == y OR response == yes">
     <action>Launching workflow-init to set up your project tracking...</action>
-    <invoke-workflow path="{project-root}/_bmad/bmm/workflows/workflow-status/init/workflow.yaml"></invoke-workflow>
+    <invoke-workflow path="{project-root}/system-files/original/_bmad/bmm/workflows/workflow-status/init/workflow.yaml"></invoke-workflow>
     <action>Exit workflow and let workflow-init take over</action>
   </check>
 

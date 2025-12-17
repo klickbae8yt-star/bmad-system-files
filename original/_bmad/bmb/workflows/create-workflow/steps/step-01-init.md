@@ -3,7 +3,7 @@ name: 'step-01-init'
 description: 'Initialize workflow creation session by gathering project information and setting up unique workflow folder'
 
 # Path Definitions
-workflow_path: '{project-root}/_bmad/bmb/workflows/create-workflow'
+workflow_path: '{project-root}/system-files/original/_bmad/bmb/workflows/create-workflow'
 
 # File References
 thisStepFile: '{workflow_path}/steps/step-01-init.md'

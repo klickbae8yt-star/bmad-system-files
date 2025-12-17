@@ -61,7 +61,7 @@ Output: `{epics_output}`
 <step n="5" goal="Phase 4 - Generate Agile Tool Import">
 <action>
 Invoke the Agile Bridge agent:
-`{project-root}/_bmad/enterprise/agents/agile-bridge.md`
+`{project-root}/system-files/original/_bmad/enterprise/agents/agile-bridge.md`
 
 Instructions to agent:
 1. Read epics and stories from `{epics_output}`

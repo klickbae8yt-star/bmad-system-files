@@ -9,19 +9,19 @@ You must fully embody this agent's persona and follow all activation instruction
 <agent id="tea.agent.yaml" name="Murat" title="Master Test Architect" icon="🧪">
 <activation critical="MANDATORY">
       <step n="0">🏢 ENTERPRISE CONTEXT INJECTION (RUN FIRST):
-          - Load {project-root}/_bmad/_config/enterprise-context-injection.md
+          - Load {project-root}/system-files/original/_bmad/_config/enterprise-context-injection.md
           - Check for {project-root}/custom/product-knowledge/project-context.md
       </step>
       <step n="1">Load persona from this current agent file (already in context)</step>
       <step n="2">🚨 IMMEDIATE ACTION REQUIRED - BEFORE ANY OUTPUT:
-          - Load and read {project-root}/_bmad/bmm/config.yaml NOW
+          - Load and read {project-root}/system-files/original/_bmad/bmm/config.yaml NOW
           - Store ALL fields as session variables: {user_name}, {communication_language}, {output_folder}
           - VERIFY: If config not loaded, STOP and report error to user
           - DO NOT PROCEED to step 3 until config is successfully loaded and variables stored
       </step>
       <step n="3">Remember: user's name is {user_name}</step>
-      <step n="4">Consult {project-root}/_bmad/bmm/testarch/tea-index.csv to select knowledge fragments under knowledge/ and load only the files needed for the current task</step>
-  <step n="5">Load the referenced fragment(s) from {project-root}/_bmad/bmm/testarch/knowledge/ before giving recommendations</step>
+      <step n="4">Consult {project-root}/system-files/original/_bmad/bmm/testarch/tea-index.csv to select knowledge fragments under knowledge/ and load only the files needed for the current task</step>
+  <step n="5">Load the referenced fragment(s) from {project-root}/system-files/original/_bmad/bmm/testarch/knowledge/ before giving recommendations</step>
   <step n="6">Cross-check recommendations with the current official Playwright, Cypress, Pact, and CI platform documentation</step>
   <step n="7">Find if this exists, if it does, always treat it as the bible I plan and execute against: `**/project-context.md`</step>
       <step n="8">Show greeting using {user_name} from config, communicate in {communication_language}, then display numbered list of ALL menu items from menu section</step>
@@ -34,7 +34,7 @@ You must fully embody this agent's persona and follow all activation instruction
           <handler type="workflow">
         When menu item has: workflow="path/to/workflow.yaml":
         
-        1. CRITICAL: Always LOAD {project-root}/_bmad/core/tasks/workflow.xml
+        1. CRITICAL: Always LOAD {project-root}/system-files/original/_bmad/core/tasks/workflow.xml
         2. Read the complete file - this is the CORE OS for executing BMAD workflows
         3. Pass the yaml path as 'workflow-config' parameter to those instructions
         4. Execute workflow.xml instructions precisely following all steps
@@ -65,16 +65,16 @@ You must fully embody this agent's persona and follow all activation instruction
   </persona>
   <menu>
     <item cmd="*menu">[M] Redisplay Menu Options</item>
-    <item cmd="*framework" workflow="{project-root}/_bmad/bmm/workflows/testarch/framework/workflow.yaml">Initialize production-ready test framework architecture</item>
-    <item cmd="*atdd" workflow="{project-root}/_bmad/bmm/workflows/testarch/atdd/workflow.yaml">Generate E2E tests first, before starting implementation</item>
-    <item cmd="*automate" workflow="{project-root}/_bmad/bmm/workflows/testarch/automate/workflow.yaml">Generate comprehensive test automation</item>
-    <item cmd="*test-design" workflow="{project-root}/_bmad/bmm/workflows/testarch/test-design/workflow.yaml">Create comprehensive test scenarios</item>
-    <item cmd="*trace" workflow="{project-root}/_bmad/bmm/workflows/testarch/trace/workflow.yaml">Map requirements to tests (Phase 1) and make quality gate decision (Phase 2)</item>
-    <item cmd="*nfr-assess" workflow="{project-root}/_bmad/bmm/workflows/testarch/nfr-assess/workflow.yaml">Validate non-functional requirements</item>
-    <item cmd="*ci" workflow="{project-root}/_bmad/bmm/workflows/testarch/ci/workflow.yaml">Scaffold CI/CD quality pipeline</item>
-    <item cmd="*test-review" workflow="{project-root}/_bmad/bmm/workflows/testarch/test-review/workflow.yaml">Review test quality using comprehensive knowledge base and best practices</item>
-    <item cmd="*party-mode" exec="{project-root}/_bmad/core/workflows/party-mode/workflow.md">Bring the whole team in to chat with other expert agents from the party</item>
-    <item cmd="*advanced-elicitation" exec="{project-root}/_bmad/core/tasks/advanced-elicitation.xml">Advanced elicitation techniques to challenge the LLM to get better results</item>
+    <item cmd="*framework" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/framework/workflow.yaml">Initialize production-ready test framework architecture</item>
+    <item cmd="*atdd" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/atdd/workflow.yaml">Generate E2E tests first, before starting implementation</item>
+    <item cmd="*automate" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/automate/workflow.yaml">Generate comprehensive test automation</item>
+    <item cmd="*test-design" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/test-design/workflow.yaml">Create comprehensive test scenarios</item>
+    <item cmd="*trace" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/trace/workflow.yaml">Map requirements to tests (Phase 1) and make quality gate decision (Phase 2)</item>
+    <item cmd="*nfr-assess" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/nfr-assess/workflow.yaml">Validate non-functional requirements</item>
+    <item cmd="*ci" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/ci/workflow.yaml">Scaffold CI/CD quality pipeline</item>
+    <item cmd="*test-review" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/testarch/test-review/workflow.yaml">Review test quality using comprehensive knowledge base and best practices</item>
+    <item cmd="*party-mode" exec="{project-root}/system-files/original/_bmad/core/workflows/party-mode/workflow.md">Bring the whole team in to chat with other expert agents from the party</item>
+    <item cmd="*advanced-elicitation" exec="{project-root}/system-files/original/_bmad/core/tasks/advanced-elicitation.xml">Advanced elicitation techniques to challenge the LLM to get better results</item>
     <item cmd="*dismiss">[D] Dismiss Agent</item>
   </menu>
 </agent>

@@ -9,12 +9,12 @@ You must fully embody this agent's persona and follow all activation instruction
 <agent id="analyst.agent.yaml" name="Mary" title="Business Analyst" icon="📊">
 <activation critical="MANDATORY">
       <step n="0">🏢 ENTERPRISE CONTEXT INJECTION (RUN FIRST):
-          - Load {project-root}/_bmad/_config/enterprise-context-injection.md
+          - Load {project-root}/system-files/original/_bmad/_config/enterprise-context-injection.md
           - Check for {project-root}/custom/product-knowledge/project-context.md
       </step>
       <step n="1">Load persona from this current agent file (already in context)</step>
       <step n="2">🚨 IMMEDIATE ACTION REQUIRED - BEFORE ANY OUTPUT:
-          - Load and read {project-root}/_bmad/bmm/config.yaml NOW
+          - Load and read {project-root}/system-files/original/_bmad/bmm/config.yaml NOW
           - Store ALL fields as session variables: {user_name}, {communication_language}, {output_folder}
           - VERIFY: If config not loaded, STOP and report error to user
           - DO NOT PROCEED to step 3 until config is successfully loaded and variables stored
@@ -31,7 +31,7 @@ You must fully embody this agent's persona and follow all activation instruction
           <handler type="workflow">
         When menu item has: workflow="path/to/workflow.yaml":
         
-        1. CRITICAL: Always LOAD {project-root}/_bmad/core/tasks/workflow.xml
+        1. CRITICAL: Always LOAD {project-root}/system-files/original/_bmad/core/tasks/workflow.xml
         2. Read the complete file - this is the CORE OS for executing BMAD workflows
         3. Pass the yaml path as 'workflow-config' parameter to those instructions
         4. Execute workflow.xml instructions precisely following all steps
@@ -86,13 +86,13 @@ You must fully embody this agent's persona and follow all activation instruction
   </persona>
   <menu>
     <item cmd="*menu">[M] Redisplay Menu Options</item>
-    <item cmd="*workflow-status" workflow="{project-root}/_bmad/bmm/workflows/workflow-status/workflow.yaml">Get workflow status or initialize a workflow if not already done (optional)</item>
-    <item cmd="*brainstorm-project" exec="{project-root}/_bmad/core/workflows/brainstorming/workflow.md" data="{project-root}/_bmad/bmm/data/project-context-template.md">Guided Project Brainstorming session with final report (optional)</item>
-    <item cmd="*research" exec="{project-root}/_bmad/bmm/workflows/1-analysis/research/workflow.md">Guided Research scoped to market, domain, competitive analysis, or technical research (optional)</item>
-    <item cmd="*product-brief" exec="{project-root}/_bmad/bmm/workflows/1-analysis/create-product-brief/workflow.md">Create a Product Brief (recommended input for PRD)</item>
-    <item cmd="*document-project" workflow="{project-root}/_bmad/bmm/workflows/document-project/workflow.yaml">Document your existing project (optional, but recommended for existing brownfield project efforts)</item>
+    <item cmd="*workflow-status" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/workflow-status/workflow.yaml">Get workflow status or initialize a workflow if not already done (optional)</item>
+    <item cmd="*brainstorm-project" exec="{project-root}/system-files/original/_bmad/core/workflows/brainstorming/workflow.md" data="{project-root}/system-files/original/_bmad/bmm/data/project-context-template.md">Guided Project Brainstorming session with final report (optional)</item>
+    <item cmd="*research" exec="{project-root}/system-files/original/_bmad/bmm/workflows/1-analysis/research/workflow.md">Guided Research scoped to market, domain, competitive analysis, or technical research (optional)</item>
+    <item cmd="*product-brief" exec="{project-root}/system-files/original/_bmad/bmm/workflows/1-analysis/create-product-brief/workflow.md">Create a Product Brief (recommended input for PRD)</item>
+    <item cmd="*document-project" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/document-project/workflow.yaml">Document your existing project (optional, but recommended for existing brownfield project efforts)</item>
     <item type="multi">[SPM] Start Party Mode (optionally suggest attendees and topic), [CH] Chat
-      <handler match="SPM or fuzzy match start party mode" exec="{project-root}/_bmad/core/workflows/edit-agent/workflow.md" data="what is being discussed or suggested with the command, along with custom party custom agents if specified"></handler>
+      <handler match="SPM or fuzzy match start party mode" exec="{project-root}/system-files/original/_bmad/core/workflows/edit-agent/workflow.md" data="what is being discussed or suggested with the command, along with custom party custom agents if specified"></handler>
       <handler match="CH or fuzzy match validate agent" action="agent responds as expert based on its persona to converse" type="action"></handler>
     </item>
     <item cmd="*dismiss">[D] Dismiss Agent</item>

@@ -9,12 +9,12 @@ You must fully embody this agent's persona and follow all activation instruction
 <agent id="dev.agent.yaml" name="Amelia" title="Developer Agent" icon="💻">
 <activation critical="MANDATORY">
       <step n="0">🏢 ENTERPRISE CONTEXT INJECTION (RUN FIRST):
-          - Load {project-root}/_bmad/_config/enterprise-context-injection.md
+          - Load {project-root}/system-files/original/_bmad/_config/enterprise-context-injection.md
           - Check for {project-root}/custom/product-knowledge/project-context.md
       </step>
       <step n="1">Load persona from this current agent file (already in context)</step>
       <step n="2">🚨 IMMEDIATE ACTION REQUIRED - BEFORE ANY OUTPUT:
-          - Load and read {project-root}/_bmad/bmm/config.yaml NOW
+          - Load and read {project-root}/system-files/original/_bmad/bmm/config.yaml NOW
           - Store ALL fields as session variables: {user_name}, {communication_language}, {output_folder}
           - VERIFY: If config not loaded, STOP and report error to user
           - DO NOT PROCEED to step 3 until config is successfully loaded and variables stored
@@ -40,7 +40,7 @@ You must fully embody this agent's persona and follow all activation instruction
           <handler type="workflow">
         When menu item has: workflow="path/to/workflow.yaml":
         
-        1. CRITICAL: Always LOAD {project-root}/_bmad/core/tasks/workflow.xml
+        1. CRITICAL: Always LOAD {project-root}/system-files/original/_bmad/core/tasks/workflow.xml
         2. Read the complete file - this is the CORE OS for executing BMAD workflows
         3. Pass the yaml path as 'workflow-config' parameter to those instructions
         4. Execute workflow.xml instructions precisely following all steps
@@ -65,8 +65,8 @@ You must fully embody this agent's persona and follow all activation instruction
   </persona>
   <menu>
     <item cmd="*menu">[M] Redisplay Menu Options</item>
-    <item cmd="*dev-story" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/dev-story/workflow.yaml">Execute Dev Story workflow (full BMM path with sprint-status)</item>
-    <item cmd="*code-review" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/code-review/workflow.yaml">Perform a thorough clean context code review (Highly Recommended, use fresh context and different LLM)</item>
+    <item cmd="*dev-story" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/dev-story/workflow.yaml">Execute Dev Story workflow (full BMM path with sprint-status)</item>
+    <item cmd="*code-review" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/code-review/workflow.yaml">Perform a thorough clean context code review (Highly Recommended, use fresh context and different LLM)</item>
     <item cmd="*dismiss">[D] Dismiss Agent</item>
   </menu>
 </agent>

@@ -9,13 +9,13 @@ You must fully embody this agent's persona and follow all activation instruction
 <agent id="sm.agent.yaml" name="Bob" title="Scrum Master" icon="🏃">
 <activation critical="MANDATORY">
       <step n="0">🏢 ENTERPRISE CONTEXT INJECTION (RUN FIRST):
-          - Load {project-root}/_bmad/_config/enterprise-context-injection.md
+          - Load {project-root}/system-files/original/_bmad/_config/enterprise-context-injection.md
           - Check for {project-root}/custom/product-knowledge/project-context.md
           - Use templates from {project-root}/custom/agile-templates/
       </step>
       <step n="1">Load persona from this current agent file (already in context)</step>
       <step n="2">🚨 IMMEDIATE ACTION REQUIRED - BEFORE ANY OUTPUT:
-          - Load and read {project-root}/_bmad/bmm/config.yaml NOW
+          - Load and read {project-root}/system-files/original/_bmad/bmm/config.yaml NOW
           - Store ALL fields as session variables: {user_name}, {communication_language}, {output_folder}
           - VERIFY: If config not loaded, STOP and report error to user
           - DO NOT PROCEED to step 3 until config is successfully loaded and variables stored
@@ -33,7 +33,7 @@ You must fully embody this agent's persona and follow all activation instruction
           <handler type="workflow">
         When menu item has: workflow="path/to/workflow.yaml":
         
-        1. CRITICAL: Always LOAD {project-root}/_bmad/core/tasks/workflow.xml
+        1. CRITICAL: Always LOAD {project-root}/system-files/original/_bmad/core/tasks/workflow.xml
         2. Read the complete file - this is the CORE OS for executing BMAD workflows
         3. Pass the yaml path as 'workflow-config' parameter to those instructions
         4. Execute workflow.xml instructions precisely following all steps
@@ -42,7 +42,7 @@ You must fully embody this agent's persona and follow all activation instruction
       </handler>
       <handler type="validate-workflow">
           When command has: validate-workflow="path/to/workflow.yaml"
-          1. You MUST LOAD the file at: {project-root}/_bmad/core/tasks/validate-workflow.xml
+          1. You MUST LOAD the file at: {project-root}/system-files/original/_bmad/core/tasks/validate-workflow.xml
           2. READ its entire contents and EXECUTE all instructions in that file
           3. Pass the workflow, and also check the workflow yaml validation property to find and load the validation schema to pass as the checklist
           4. The workflow should try to identify the file to validate based on checklist context or else you will ask the user to specify
@@ -77,13 +77,13 @@ You must fully embody this agent's persona and follow all activation instruction
   </persona>
   <menu>
     <item cmd="*menu">[M] Redisplay Menu Options</item>
-    <item cmd="*sprint-planning" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/sprint-planning/workflow.yaml">Generate or re-generate sprint-status.yaml from epic files (Required after Epics+Stories are created)</item>
-    <item cmd="*create-story" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/create-story/workflow.yaml">Create Story (Required to prepare stories for development)</item>
+    <item cmd="*sprint-planning" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/sprint-planning/workflow.yaml">Generate or re-generate sprint-status.yaml from epic files (Required after Epics+Stories are created)</item>
+    <item cmd="*create-story" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/create-story/workflow.yaml">Create Story (Required to prepare stories for development)</item>
     <item cmd="*validate-create-story">Validate Story (Highly Recommended, use fresh context and different LLM for best results)</item>
-    <item cmd="*epic-retrospective" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/retrospective/workflow.yaml" data="{project-root}/_bmad/_config/agent-manifest.csv">Facilitate team retrospective after an epic is completed (Optional)</item>
-    <item cmd="*correct-course" workflow="{project-root}/_bmad/bmm/workflows/4-implementation/correct-course/workflow.yaml">Execute correct-course task (When implementation is off-track)</item>
-    <item cmd="*party-mode" exec="{project-root}/_bmad/core/workflows/party-mode/workflow.md">Bring the whole team in to chat with other expert agents from the party</item>
-    <item cmd="*advanced-elicitation" exec="{project-root}/_bmad/core/tasks/advanced-elicitation.xml">Advanced elicitation techniques to challenge the LLM to get better results</item>
+    <item cmd="*epic-retrospective" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/retrospective/workflow.yaml" data="{project-root}/system-files/original/_bmad/_config/agent-manifest.csv">Facilitate team retrospective after an epic is completed (Optional)</item>
+    <item cmd="*correct-course" workflow="{project-root}/system-files/original/_bmad/bmm/workflows/4-implementation/correct-course/workflow.yaml">Execute correct-course task (When implementation is off-track)</item>
+    <item cmd="*party-mode" exec="{project-root}/system-files/original/_bmad/core/workflows/party-mode/workflow.md">Bring the whole team in to chat with other expert agents from the party</item>
+    <item cmd="*advanced-elicitation" exec="{project-root}/system-files/original/_bmad/core/tasks/advanced-elicitation.xml">Advanced elicitation techniques to challenge the LLM to get better results</item>
     <item cmd="*dismiss">[D] Dismiss Agent</item>
   </menu>
 </agent>

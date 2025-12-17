@@ -9,7 +9,7 @@ This file provides context about enterprise agents and when/how to invoke them.
 ## 🤖 Enterprise Agents Available
 
 ### 1. Domain Sentinel
-- **Agent Path:** `{project-root}/_bmad/enterprise/agents/domain-sentinel.md`
+- **Agent Path:** `{project-root}/system-files/original/_bmad/enterprise/agents/domain-sentinel.md`
 - **Purpose:** Product context guardian & team configurator
 - **When to Use:**
   - Project initialization
@@ -17,7 +17,7 @@ This file provides context about enterprise agents and when/how to invoke them.
   - Configure team settings
 
 ### 2. Agile Bridge
-- **Agent Path:** `{project-root}/_bmad/enterprise/agents/agile-bridge.md`
+- **Agent Path:** `{project-root}/system-files/original/_bmad/enterprise/agents/agile-bridge.md`
 - **Purpose:** Transform BMAD stories to Rally/Jira import format
 - **When to Use:**
   - After generating Epics & Stories
@@ -25,7 +25,7 @@ This file provides context about enterprise agents and when/how to invoke them.
   - When exporting to Rally/Jira
 
 ### 3. Design Architect
-- **Agent Path:** `{project-root}/_bmad/enterprise/agents/design-architect.md`
+- **Agent Path:** `{project-root}/system-files/original/_bmad/enterprise/agents/design-architect.md`
 - **Purpose:** Generate design system-compliant wireframes
 - **When to Use:**
   - During UX design phase

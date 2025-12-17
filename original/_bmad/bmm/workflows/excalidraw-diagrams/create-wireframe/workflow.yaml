@@ -3,27 +3,27 @@ description: "Create website or app wireframes in Excalidraw format"
 author: "BMad"
 
 # Config values
-config_source: "{project-root}/_bmad/bmm/config.yaml"
+config_source: "{project-root}/system-files/original/_bmad/bmm/config.yaml"
 output_folder: "{config_source}:output_folder"
 
 # Workflow components
-installed_path: "{project-root}/_bmad/bmm/workflows/excalidraw-diagrams/create-wireframe"
-shared_path: "{project-root}/_bmad/bmm/workflows/excalidraw-diagrams/_shared"
+installed_path: "{project-root}/system-files/original/_bmad/bmm/workflows/excalidraw-diagrams/create-wireframe"
+shared_path: "{project-root}/system-files/original/_bmad/bmm/workflows/excalidraw-diagrams/_shared"
 instructions: "{installed_path}/instructions.md"
 validation: "{installed_path}/checklist.md"
 
 # Core Excalidraw resources (universal knowledge)
-helpers: "{project-root}/_bmad/core/resources/excalidraw/excalidraw-helpers.md"
-json_validation: "{project-root}/_bmad/core/resources/excalidraw/validate-json-instructions.md"
+helpers: "{project-root}/system-files/original/_bmad/core/resources/excalidraw/excalidraw-helpers.md"
+json_validation: "{project-root}/system-files/original/_bmad/core/resources/excalidraw/validate-json-instructions.md"
 
 # Domain-specific resources (technical diagrams)
 templates: "{shared_path}/excalidraw-templates.yaml"
 library: "{shared_path}/excalidraw-library.json"
 
 # Enterprise context (optional) - Design System
-enterprise_context: "{project-root}/_bmad/_config/enterprise-workflow-context.md"
+enterprise_context: "{project-root}/system-files/original/_bmad/_config/enterprise-workflow-context.md"
 design_catalog: "{project-root}/custom/design-system/manifest.json"
-design_architect_agent: "{project-root}/_bmad/enterprise/agents/design-architect.md"
+design_architect_agent: "{project-root}/system-files/original/_bmad/enterprise/agents/design-architect.md"
 
 # Output file (respects user's configured output_folder)
 default_output_file: "{output_folder}/excalidraw-diagrams/wireframe-{timestamp}.excalidraw"

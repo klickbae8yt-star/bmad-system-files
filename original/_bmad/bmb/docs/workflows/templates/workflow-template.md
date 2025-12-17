@@ -101,4 +101,4 @@ Example: Load, read the full file and then execute `{workflow_path}/steps/step-0
 
 ### NOTE: You can View a real example of a perfect workflow.md file that was created from this template
 
-`{project-root}/_bmad/bmb/reference/workflows/meal-prep-nutrition/workflow.md`
+`{project-root}/system-files/original/_bmad/bmb/reference/workflows/meal-prep-nutrition/workflow.md`

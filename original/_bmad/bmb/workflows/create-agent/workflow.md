@@ -49,7 +49,7 @@ This uses **step-file architecture** for disciplined execution:
 
 ### 1. Configuration Loading
 
-Load and read full config from `{project-root}/_bmad/bmb/config.yaml`:
+Load and read full config from `{project-root}/system-files/original/_bmad/bmb/config.yaml`:
 
 - `project_name`, `user_name`, `communication_language`, `document_output_language`, `bmb_creations_output_folder`
 

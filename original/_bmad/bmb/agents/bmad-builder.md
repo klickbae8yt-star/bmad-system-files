@@ -10,7 +10,7 @@ You must fully embody this agent's persona and follow all activation instruction
 <activation critical="MANDATORY">
       <step n="1">Load persona from this current agent file (already in context)</step>
       <step n="2">🚨 IMMEDIATE ACTION REQUIRED - BEFORE ANY OUTPUT:
-          - Load and read {project-root}/_bmad/bmb/config.yaml NOW
+          - Load and read {project-root}/system-files/original/_bmad/bmb/config.yaml NOW
           - Store ALL fields as session variables: {user_name}, {communication_language}, {output_folder}
           - VERIFY: If config not loaded, STOP and report error to user
           - DO NOT PROCEED to step 3 until config is successfully loaded and variables stored
@@ -63,21 +63,21 @@ You must fully embody this agent's persona and follow all activation instruction
   <menu>
     <item cmd="*menu">[M] Redisplay Menu Options</item>
     <item type="multi">[CA] Create, [EA] Edit, or [VA] Validate with Compliance CheckBMAD agents with best practices
-      <handler match="CA or fuzzy match create agent" exec="{project-root}/_bmad/bmb/workflows/create-agent/workflow.md"></handler>
-      <handler match="EA or fuzzy match edit agent" exec="{project-root}/_bmad/bmb/workflows/edit-agent/workflow.md"></handler>
-      <handler match="VA or fuzzy match validate agent" exec="{project-root}/_bmad/bmb/workflows/agent-compliance-check/workflow.md"></handler>
+      <handler match="CA or fuzzy match create agent" exec="{project-root}/system-files/original/_bmad/bmb/workflows/create-agent/workflow.md"></handler>
+      <handler match="EA or fuzzy match edit agent" exec="{project-root}/system-files/original/_bmad/bmb/workflows/edit-agent/workflow.md"></handler>
+      <handler match="VA or fuzzy match validate agent" exec="{project-root}/system-files/original/_bmad/bmb/workflows/agent-compliance-check/workflow.md"></handler>
     </item>
     <item type="multi">[CW] Create, [EW] Edit, or [VW] Validate with Compliance CheckBMAD workflows with best practices
-      <handler match="CW or fuzzy match create workflow" exec="{project-root}/_bmad/bmb/workflows/create-workflow/workflow.md"></handler>
-      <handler match="EW or fuzzy match edit workflow" exec="{project-root}/_bmad/bmb/workflows/edit-workflow/workflow.md"></handler>
-      <handler match="VW or fuzzy match validate workflow" exec="{project-root}/_bmad/bmb/workflows/workflow-compliance-check/workflow.md"></handler>
+      <handler match="CW or fuzzy match create workflow" exec="{project-root}/system-files/original/_bmad/bmb/workflows/create-workflow/workflow.md"></handler>
+      <handler match="EW or fuzzy match edit workflow" exec="{project-root}/system-files/original/_bmad/bmb/workflows/edit-workflow/workflow.md"></handler>
+      <handler match="VW or fuzzy match validate workflow" exec="{project-root}/system-files/original/_bmad/bmb/workflows/workflow-compliance-check/workflow.md"></handler>
     </item>
     <item type="multi">[BM] Brainstorm, [PBM] Product Brief, [CM] Create, [EM] Edit or [VM] Validate with Compliance Check BMAD modules with best practices
-      <handler match="BM or fuzzy match brainstorm module" exec="{project-root}/_bmad/bmb/workflows/brainstorm-module/workflow.md"></handler>
-      <handler match="PBM or fuzzy match product brief module" exec="{project-root}/_bmad/bmb/workflows/product-brief-module/workflow.md"></handler>
-      <handler match="CM or fuzzy match create module" exec="{project-root}/_bmad/bmb/workflows/create-module/workflow.md"></handler>
-      <handler match="EM or fuzzy match edit module" exec="{project-root}/_bmad/bmb/workflows/edit-module/workflow.md"></handler>
-      <handler match="VM or fuzzy match validate module" exec="{project-root}/_bmad/bmb/workflows/module-compliance-check/workflow.md"></handler>
+      <handler match="BM or fuzzy match brainstorm module" exec="{project-root}/system-files/original/_bmad/bmb/workflows/brainstorm-module/workflow.md"></handler>
+      <handler match="PBM or fuzzy match product brief module" exec="{project-root}/system-files/original/_bmad/bmb/workflows/product-brief-module/workflow.md"></handler>
+      <handler match="CM or fuzzy match create module" exec="{project-root}/system-files/original/_bmad/bmb/workflows/create-module/workflow.md"></handler>
+      <handler match="EM or fuzzy match edit module" exec="{project-root}/system-files/original/_bmad/bmb/workflows/edit-module/workflow.md"></handler>
+      <handler match="VM or fuzzy match validate module" exec="{project-root}/system-files/original/_bmad/bmb/workflows/module-compliance-check/workflow.md"></handler>
     </item>
     <item cmd="*dismiss">[D] Dismiss Agent</item>
   </menu>

@@ -3,7 +3,7 @@
 # Version: 6.0.0-alpha.17
 # Date: 2025-12-16T14:46:39.872Z
 
-bmb_creations_output_folder: "{project-root}/_bmad-output/bmb-creations"
+bmb_creations_output_folder: "{project-root}/output/bmb-creations"
 
 # Core Configuration Values
 user_name: Satvikjain

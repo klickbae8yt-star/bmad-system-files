@@ -3,7 +3,7 @@ description: "Full Enterprise SAFe Agile Delivery Cycle"
 author: "Enterprise Module"
 
 # Config source
-config_source: "{project-root}/_bmad/enterprise/config.yaml"
+config_source: "{project-root}/system-files/original/_bmad/enterprise/config.yaml"
 user_name: "{config_source}:user_name"
 communication_language: "{config_source}:communication_language"
 
@@ -15,7 +15,7 @@ agile_templates: "{config_source}:agile_templates"
 output_folder: "{config_source}:output_folder"
 
 # Workflow components
-installed_path: "{project-root}/_bmad/enterprise/workflows/safe-delivery-cycle"
+installed_path: "{project-root}/system-files/original/_bmad/enterprise/workflows/safe-delivery-cycle"
 instructions: "{installed_path}/instructions.md"
 
 # Output files (various stages)

@@ -54,7 +54,7 @@ agent:
       triggers:
         - party-mode:
           input: SPM or fuzzy match start party mode
-          route: '{project-root}/_bmad/core/workflows/edit-agent/workflow.md'
+          route: '{project-root}/system-files/original/_bmad/core/workflows/edit-agent/workflow.md'
           data: what is being discussed or suggested with the command
           type: exec
         - expert-chat:
@@ -82,7 +82,7 @@ agent:
 
     # Workflow for complex processes
     - trigger: 'generate-report'
-      route: '{project-root}/_bmad/{custom_module}/workflows/report-gen/workflow.md'
+      route: '{project-root}/system-files/original/_bmad/{custom_module}/workflows/report-gen/workflow.md'
       description: 'Generate detailed report 📊'
 
     # Exec with internal prompt reference
@@ -155,7 +155,7 @@ Expert agents support three types of menu actions:
 
 ```yaml
 - trigger: 'generate-report'
-  route: '{project-root}/_bmad/{custom_module}/workflows/report-gen/workflow.md'
+  route: '{project-root}/system-files/original/_bmad/{custom_module}/workflows/report-gen/workflow.md'
   description: 'Generate report 📊'
 ```
 
@@ -301,11 +301,11 @@ type: action
       triggers:
         - pitch-deck:
           input: PD or fuzzy match pitch deck
-          route: "{project-root}/_bmad/{custom_module}/workflows/pitch-deck/workflow.md"
+          route: "{project-root}/system-files/original/_bmad/{custom_module}/workflows/pitch-deck/workflow.md"
           description: 'Investor pitch deck 📈'
         - explainer:
           input: EX or fuzzy match explainer
-          route: "{project-root}/_bmad/{custom_module}/workflows/explainer/workflow.md"
+          route: "{project-root}/system-files/original/_bmad/{custom_module}/workflows/explainer/workflow.md"
           description: 'Video explainer 🎥'
 
     - trigger: 'save-project'

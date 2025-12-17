@@ -3,7 +3,7 @@ description: "Initialize Team Configuration and Product Context"
 author: "Enterprise Module"
 
 # Config source
-config_source: "{project-root}/_bmad/enterprise/config.yaml"
+config_source: "{project-root}/system-files/original/_bmad/enterprise/config.yaml"
 user_name: "{config_source}:user_name"
 communication_language: "{config_source}:communication_language"
 
@@ -13,7 +13,7 @@ product_knowledge: "{config_source}:product_knowledge"
 team_config: "{config_source}:team_config"
 
 # Workflow components
-installed_path: "{project-root}/_bmad/enterprise/workflows/initialize-team"
+installed_path: "{project-root}/system-files/original/_bmad/enterprise/workflows/initialize-team"
 instructions: "{installed_path}/instructions.md"
 
 # Output files

@@ -106,7 +106,7 @@ Modules can share workflows:
 
 ```yaml
 # In agent menu item:
-workflow: '{project-root}/_bmad/other-module/workflows/shared-workflow/workflow.yaml'
+workflow: '{project-root}/system-files/original/_bmad/other-module/workflows/shared-workflow/workflow.yaml'
 ```
 
 Common patterns:
